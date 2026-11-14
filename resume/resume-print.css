@@ -2,6 +2,28 @@
   margin: 1cm 1cm;
 }
 
+nautilus-paginated,
+gnome2-about,
+gnome2-panel,
+desktop-icon,
+[wm-id="/"],
+[wm-id="/latest/"],
+gtk2-window::part(titlebar) {
+  display: none;
+}
+
+gtk2-scrolled-window,
+.resume-content,
+gnome2-desktop,
+gtk2-window {
+  border: none;
+  padding: 0;
+  box-shadow: none;
+  display: contents;
+  height: unset;
+  width: unset;
+}
+
 .screen-only {
   display: none !important;
 }
@@ -33,7 +55,7 @@ body {
 }
 
 main {
-  display: block;
+  display: contents;
 }
 
 main > * {
@@ -222,8 +244,12 @@ h3 {
   padding: initial;
 }
 
-:is(#experience, #open-source, #tools) ul li svg {
-  display: none;
+:is(#experience, #open-source, #tools) ul li {
+  svg { display: none; }
+  li::after {
+    display: inline;
+    content: attr(name);
+  }
 }
 
 .technologies {

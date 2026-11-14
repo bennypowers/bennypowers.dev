@@ -59,14 +59,6 @@ const getResumeData = tag =>
       <sprite-icon name="print" aria-hidden="true"></sprite-icon>
     </button>
   </section>
-
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-    <span itemprop="addressRegion">Jerusalem</span>,
-    <span itemprop="addressCountry">Israel</span>
-    <span itemprop="nationality" role="img" aria-label="Israeli">🇮🇱</span>
-    <span itemprop="nationality" role="img" aria-label="Canadian">🇨🇦</span>
-    <a itemprop="email" href="mailto:web@bennypowers.com">web@bennypowers.com</a>
-  </address>
 </header>
 
 <main>
@@ -153,7 +145,7 @@ const getResumeData = tag =>
           <ul>
             <li webc:for="technology of role.technologies"
                 itemprop="itemListElement"
-                :title="icons[technology]?.title">
+                :title="technology">
               <sprite-icon :name="technology" aria-hidden="true"></sprite-icon>
             </li>
           </ul>

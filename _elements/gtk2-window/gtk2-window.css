@@ -289,3 +289,15 @@
     display: none;
   }
 }
+
+@media print {
+  #statusbar-area,
+  #menubar-area,
+  [data-cardinal] {
+    display: none;
+  }
+  #content-frame {
+    display: contents;
+  }
+}
+
