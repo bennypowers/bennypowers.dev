@@ -12,9 +12,10 @@
   padding: 4px 6px;
 
   /** GNOME Terminal monospace font */
-  font-family: "Monospace", "DejaVu Sans Mono", "Courier New", monospace;
+  font-family: monospace, "DejaVu Sans Mono", "Courier New", monospace;
   font-size: 12px;
   line-height: 1.15;
+
   /** VTE default foreground: White on Black profile */
   color: #aaaaaa;
   cursor: text;
@@ -84,11 +85,12 @@
   background: transparent;
   border: none;
   outline: none;
+
   /** VTE default foreground: White on Black profile */
   color: #aaaaaa;
 
   /** GNOME Terminal monospace font */
-  font-family: "Monospace", "DejaVu Sans Mono", "Courier New", monospace;
+  font-family: monospace, "DejaVu Sans Mono", "Courier New", monospace;
   font-size: 12px;
   line-height: 1.15;
   padding: 0;

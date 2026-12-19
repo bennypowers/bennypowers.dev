@@ -1,7 +1,7 @@
 :not(
-pf-accordion,
-pf-modal,
-pf-card
+  pf-accordion,
+  pf-modal,
+  pf-card
 ) :is(h1, h2, h3, h4, h5, h6) {
   font-family: var(--rh-font-family-heading);
   margin-block: var(--rh-space-xl);

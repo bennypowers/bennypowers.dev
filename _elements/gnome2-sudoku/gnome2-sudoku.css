@@ -165,7 +165,6 @@
   }
 
   & button {
-
     /** Clearlooks theme token. Button background gradient */
     background: var(--cl-button-bg);
     border: 1px solid light-dark(#9d9c9b, #555753);
@@ -176,13 +175,11 @@
     font-family: inherit;
 
     &:hover {
-
       /** Clearlooks theme token. Button hover background */
       background: var(--cl-button-bg-hover);
     }
 
     &:active {
-
       /** Clearlooks theme token. Button active/pressed background */
       background: var(--cl-button-bg-active);
     }

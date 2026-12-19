@@ -29,6 +29,7 @@
 
 #separator {
   height: 1px;
+
   /** Clearlooks theme token. Menu separator line color */
   background: var(--cl-menu-separator, light-dark(#d3d7cf, #555753));
   flex-shrink: 0;
@@ -53,6 +54,7 @@
 nav {
   display: flex;
   gap: 5px;
+
   /** Clearlooks theme token. Base font size */
   font-size: var(--cl-font-size, 13px);
   flex-wrap: wrap;
@@ -80,6 +82,7 @@ h1 {
   font-weight: 700;
   text-align: center;
   margin: 16px 24px 8px;
+
   /** Clearlooks theme token. Heading text color */
   color: var(--cl-heading, light-dark(#2e3436, #eeeeec));
 }
@@ -87,6 +90,7 @@ h1 {
 #bio {
   text-align: center;
   padding: 0 32px;
+
   /** Clearlooks theme token. Secondary text color */
   color: var(--cl-text-secondary, light-dark(#555753, #babdb6));
 
@@ -103,6 +107,7 @@ h1 {
 
 dl {
   padding: 0 24px;
+
   /** Clearlooks theme token. Base font size */
   font-size: var(--cl-font-size, 13px);
 

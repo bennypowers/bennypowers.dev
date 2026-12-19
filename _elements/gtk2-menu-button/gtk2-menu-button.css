@@ -17,6 +17,7 @@ button {
   padding: 0 var(--_menubar-padding, 8px);
   height: 100%;
   cursor: default;
+
   /** Clearlooks theme token. Panel height */
   line-height: var(--cl-panel-height, 26px);
   display: inline-flex;

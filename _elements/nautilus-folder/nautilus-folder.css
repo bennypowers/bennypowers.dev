@@ -33,10 +33,13 @@
     gap: 0;
     padding: 0 3px;
     background: light-dark(#edeceb, #3c3c3c);
+
     /** Clearlooks theme token. Font family */
     font-family: var(--cl-font-family, "DejaVu Sans", sans-serif);
+
     /** Clearlooks theme token. Small font size */
     font-size: var(--cl-font-size-small, 11px);
+
     /** Clearlooks theme token. Button text color */
     color: var(--cl-button-text, light-dark(#2e3436, #eeeeec));
     position: sticky;

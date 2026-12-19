@@ -31,7 +31,7 @@
    * pattern tiled across the playing surface by set_background_from_baize
    * in board.c).
    */
-  background: url('/assets/gnome/cards/baize.png');
+  background: url("/assets/gnome/cards/baize.png");
 }
 
 /*
@@ -46,10 +46,10 @@
   border: 1.5px solid #30580d;
   background: #578132;
   box-sizing: border-box;
-}
 
-.slot.drop-target {
-  box-shadow: 0 0 0 2px #ffe040;
+  &.drop-target {
+    box-shadow: 0 0 0 2px #ffe040;
+  }
 }
 
 .card {
@@ -78,7 +78,7 @@
   border-radius: var(--_card-radius);
   box-sizing: border-box;
   overflow: hidden;
-  background-image: url('/assets/gnome/cards/bonded.svg');
+  background-image: url("/assets/gnome/cards/bonded.svg");
   background-size: calc(13 * var(--_card-width)) calc(5 * var(--_card-height));
   background-repeat: no-repeat;
 }
@@ -94,7 +94,7 @@
   border-radius: var(--_card-radius);
   box-sizing: border-box;
   overflow: hidden;
-  background-image: url('/assets/gnome/cards/bonded.svg');
+  background-image: url("/assets/gnome/cards/bonded.svg");
   background-size: calc(13 * var(--_card-width)) calc(5 * var(--_card-height));
   background-repeat: no-repeat;
   background-position:

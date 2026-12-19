@@ -188,8 +188,10 @@
   --cl-panel-height: 22px;
   --_menubar-padding: 5px;
   --_menubar-mnemonic: underline;
+
   /** Clearlooks theme token. Titlebar background reused for active menubar item */
   --_menubar-active-bg: var(--cl-titlebar-bg);
+
   /** Clearlooks theme token. Titlebar text color reused for active menubar item */
   --_menubar-active-text: var(--cl-titlebar-text, #ffffff);
   --_menubar-active-radius: var(--cl-button-radius, 3px) var(--cl-button-radius, 3px) 0 0;
@@ -197,15 +199,18 @@
   --_menu-icon-gap: 4px;
   --_menu-item-height: 22px;
   --_menu-font-size: 12px;
+
   /** Clearlooks theme token. Menu item padding */
   --cl-menu-item-padding: 2px 12px 2px 4px;
   border-bottom: 2px solid light-dark(#d3d7cf, #555753);
+
   /** Clearlooks theme token. Window body background */
   background: var(--cl-window-bg, light-dark(#edeceb, #2e3436));
   flex-shrink: 0;
 
   ::slotted(gtk2-menu-bar) {
     height: 22px;
+
     /** Clearlooks theme token. Small font size */
     font-size: var(--cl-font-size-small, 11px);
   }
@@ -213,9 +218,11 @@
 
 #statusbar-area {
   border-top: 2px solid light-dark(#d3d7cf, #555753);
+
   /** Clearlooks theme token. Window body background */
   background: var(--cl-window-bg, light-dark(#edeceb, #2e3436));
   padding: 2px 8px;
+
   /** Clearlooks theme token. Small font size */
   font-size: var(--cl-font-size-small, 11px);
   color: light-dark(#555753, #babdb6);

@@ -17,7 +17,7 @@
 }
 
 #logo path:not([fill]) {
-  fill: currentColor;
+  fill: currentcolor;
 }
 
 #container {

@@ -27,6 +27,7 @@
 
   /** Clearlooks theme token. Font family */
   font-family: var(--cl-font-family, "DejaVu Sans", sans-serif);
+
   /** Clearlooks theme token. Base font size */
   font-size: var(--_menu-font-size, var(--cl-font-size, 13px));
   cursor: default;
@@ -65,6 +66,7 @@
 
   &:hover {
     background: none;
+
     /** Clearlooks theme token. Disabled menu item text color */
     color: var(--cl-menu-item-disabled, #888a85);
   }

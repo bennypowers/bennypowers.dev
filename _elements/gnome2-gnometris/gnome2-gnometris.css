@@ -9,6 +9,7 @@
   /** Clearlooks theme token. Font family */
   font-family: var(--cl-font-family, "DejaVu Sans", sans-serif);
   user-select: none;
+
   /** Block size from tetris.cpp: BLOCK_SIZE = 40 */
   --_cell-size: 40px;
 }
