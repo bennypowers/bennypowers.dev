@@ -5,6 +5,7 @@ import Manifest from '../package.json' with { type: 'json' };
 // of our private knowledge of 11ty guts, if we want to have cognitive a11y
 // in our config files.
 await $`npx tsc node_modules/@11ty/eleventy/src/UserConfig.js
+        --ignoreConfig
         --declaration
         --allowJs
         --emitDeclarationOnly
@@ -17,6 +18,7 @@ for (const pkg in Manifest.dependencies) {
     const spec = import.meta.resolve(pkg).replace('file://', '');
     try {
       await $`npx tsc ${spec}
+              --ignoreConfig
               --declaration
               --allowJs
               --emitDeclarationOnly
