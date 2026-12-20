@@ -80,7 +80,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
-    "@pwrs/cem": "^0.9.19",
+    "@pwrs/cem": "^0.11.9",
     "esbuild": "^0.28.2",
     "piscina": "^5.1.4",
     "ts-blank-space": "^0.10.1",
