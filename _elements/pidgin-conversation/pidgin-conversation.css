@@ -130,14 +130,18 @@
   /** Clearlooks theme token. Small font size */
   font-size: var(--cl-font-size-small, 11px);
   color: light-dark(#888a85, #888a85);
+}
 
-  &::before,
-  &::after {
-    content: "";
-    flex: 1;
-    height: 1px;
-    background: light-dark(#d3d7cf, #555753);
-  }
+/* The divider lives in the light DOM, so its pseudos can't be reached
+   with a valid ::slotted() selector; browsers ignore these rules. */
+/* stylelint-disable-next-line selector-no-invalid */
+::slotted(.pidgin-date-divider)::before,
+/* stylelint-disable-next-line selector-no-invalid */
+::slotted(.pidgin-date-divider)::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: light-dark(#d3d7cf, #555753);
 }
 
 #input-area {

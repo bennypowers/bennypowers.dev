@@ -45,7 +45,7 @@ a {
 }
 
 #label {
-  /** Clearlooks theme token. Desktop icon label text color, white for contrast against desktop background */
+  /** Clearlooks theme token. Desktop icon label text color (white on desktop) */
   color: var(--cl-desktop-icon-text, #ffffff);
 
   /** Clearlooks theme token. Desktop icon label text shadow for legibility over wallpaper */

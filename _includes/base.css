@@ -132,11 +132,14 @@ img, video {
   & img { height: 40px; }
 }
 
-:is(a, h1, h2, h3, h4, h5, h6, .magic-color, blockquote::before) {
+:is(a, h1, h2, h3, h4, h5, h6, .magic-color),
+blockquote::before {
   background: var(--magic);
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
 
+:is(a, h1, h2, h3, h4, h5, h6, .magic-color) {
   &:is(a) {
     --magic-hue: var(--hue-start);
     --magic: linear-gradient(72deg, var(--magic-start), var(--magic-start));

@@ -6,18 +6,18 @@
   overscroll-behavior: contain;
 }
 
-:host(::-webkit-scrollbar) {
+::-webkit-scrollbar {
   /** Clearlooks theme token. Scrollbar track width */
   width: var(--cl-scrollbar-width, 14px);
   height: var(--cl-scrollbar-width, 14px);
 }
 
-:host(::-webkit-scrollbar-track) {
+::-webkit-scrollbar-track {
   /** Clearlooks theme token. Scrollbar track background */
   background: var(--cl-scrollbar-track, #d9d7d5);
 }
 
-:host(::-webkit-scrollbar-thumb) {
+::-webkit-scrollbar-thumb {
   background: linear-gradient(to right, light-dark(#a3bfe1, #4a6a8a), light-dark(#8daed0, #3a5a7a));
 
   /** Clearlooks theme token. Scrollbar thumb border color */
@@ -25,11 +25,11 @@
   border-radius: 2px;
 }
 
-:host(::-webkit-scrollbar-thumb:hover) {
+::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(to right, light-dark(#b3cce8, #5a7a9a), light-dark(#9dbede, #4a6a8a));
 }
 
-:host(::-webkit-scrollbar-corner) {
+::-webkit-scrollbar-corner {
   background: var(--cl-scrollbar-track, #d9d7d5);
 }
 
